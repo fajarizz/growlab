@@ -1,0 +1,43 @@
+# Local repository metadata and imported analysis projects.
+/.repo-backups/
+/ghidra/
+
+# Installed game files, local tools, dependencies, and generated output.
+**/node_modules/
+**/.cache/
+**/.tools/
+**/.local-client/
+**/build/
+**/dist/
+**/__pycache__/
+/GrowtopiaLab/third_party/
+/GrowtopiaLab/evidence/
+
+# Local credentials, certificates, databases, and machine configuration.
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+save.dat
+
+# Executables, installers, native build products, and logs.
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.pyc
+*.log
+imgui.ini
+.DS_Store
+Thumbs.db

@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-17T09:19:51.4356889Z",
+  "title": "Design System: Growtopia Lab",
+  "extensions": {
+    "colorMeta": {
+      "surface": {
+        "displayName": "surface",
+        "sourceNormalizedRgba": [
+          0.95,
+          0.97,
+          0.97,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "text": {
+        "displayName": "text",
+        "sourceNormalizedRgba": [
+          0.09,
+          0.15,
+          0.17,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "muted": {
+        "displayName": "muted",
+        "sourceNormalizedRgba": [
+          0.3,
+          0.38,
+          0.4,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "accent": {
+        "displayName": "accent",
+        "sourceNormalizedRgba": [
+          0,
+          0.35,
+          0.36,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "warning": {
+        "displayName": "warning",
+        "sourceNormalizedRgba": [
+          0.46,
+          0.27,
+          0.03,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "error": {
+        "displayName": "error",
+        "sourceNormalizedRgba": [
+          0.67,
+          0.12,
+          0.14,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "input": {
+        "displayName": "input",
+        "sourceNormalizedRgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "input-hover": {
+        "displayName": "input-hover",
+        "sourceNormalizedRgba": [
+          0.87,
+          0.94,
+          0.94,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "input-active": {
+        "displayName": "input-active",
+        "sourceNormalizedRgba": [
+          0.81,
+          0.91,
+          0.91,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "border": {
+        "displayName": "border",
+        "sourceNormalizedRgba": [
+          0.65,
+          0.74,
+          0.75,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "button": {
+        "displayName": "button",
+        "sourceNormalizedRgba": [
+          0.79,
+          0.89,
+          0.89,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "button-hover": {
+        "displayName": "button-hover",
+        "sourceNormalizedRgba": [
+          0.64,
+          0.81,
+          0.82,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "button-active": {
+        "displayName": "button-active",
+        "sourceNormalizedRgba": [
+          0.48,
+          0.72,
+          0.73,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "tab": {
+        "displayName": "tab",
+        "sourceNormalizedRgba": [
+          0.86,
+          0.92,
+          0.92,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      },
+      "tab-selected": {
+        "displayName": "tab-selected",
+        "sourceNormalizedRgba": [
+          0.7,
+          0.85,
+          0.85,
+          1
+        ],
+        "source": "src/gui.cpp:configure_style (named status colors declared at file scope)"
+      }
+    },
+    "typographyMeta": {
+      "title": {
+        "fallback": "Loaded body face",
+        "purpose": "Product title"
+      },
+      "body": {
+        "fallback": "Dear ImGui embedded",
+        "purpose": "Interface text"
+      },
+      "evidence": {
+        "fallback": "Loaded body face",
+        "purpose": "Hashes and current/original names"
+      }
+    },
+    "native": {
+      "platform": "Windows x64",
+      "mode": "operate",
+      "implementation": "C++20 / Win32 / Direct3D 11 / Dear ImGui",
+      "window": {
+        "initialWidth": 1080,
+        "initialHeight": 850,
+        "minimumWidth": 880,
+        "units": "Logical pixels including window frame; primary-monitor DPI at startup",
+        "minimumHeight": 620
+      },
+      "inputBorder": 1,
+      "footerReservation": 72,
+      "signatureTableHeight": 150,
+      "selectionRgba": [
+        0.45,
+        0.75,
+        0.75,
+        0.6
+      ],
+      "source": {
+        "path": "src/gui.cpp",
+        "sha256": "322746f39b74214f20f7295ba69d86103c4ef0973db13c88a14e4cc517a79617"
+      },
+      "components": [
+        "ImGui action buttons",
+        "Path input with native Browse dialog",
+        "Explicit PID combo box",
+        "Display name / Version scanner tabs",
+        "Fingerprint evidence block",
+        "Signature outcomes and match table",
+        "Persistent operation footer"
+      ],
+      "preview": "Native components are described from source and captures. No HTML renderer or native-fidelity HTML preview is claimed.",
+      "signatureInteraction": "Missing, ambiguous, unchanged unique candidate, and relocated unique candidate outcomes remain distinct and carry input provenance.",
+      "evidenceInvalidation": {
+        "previousPath": "Comparison",
+        "currentPath": "Identity, scan, comparison",
+        "patternOrSection": "Scan, comparison",
+        "runtimeRequest": "Worker support until successful response for selected PID"
+      },
+      "comparisonProvenance": "Both previous/current paths and SHA-256 fingerprints, plus comparison pattern and section, retained with results"
+    },
+    "verification": {
+      "captures": [
+        {
+          "path": "evidence/screenshots/scanner-corrected.png",
+          "sha256": "33e6c599d1fc1811193c21c7314c83565c9a5b0cfe72252e5578b319ae7d4048"
+        },
+        {
+          "path": "evidence/screenshots/changed-path-clears-evidence.png",
+          "sha256": "313714ef0eb096876fe9db404b96b5e591bedc39ae2d0a72e8f0adc073769fb5"
+        },
+        {
+          "path": "evidence/screenshots/packed-section-warning.png",
+          "sha256": "2ccee312e3283e7fff717b652b316eccc333037f050a07fe362df16fd1705367"
+        },
+        {
+          "path": "evidence/screenshots/name-restored.png",
+          "sha256": "dd285ad6174dabc0ab487a1705fc68425a124df6f24b428926cccad6d059d31f"
+        }
+      ],
+      "observed": [
+        "Scanner source identity and SHA-256 displayed",
+        "Changing current path clears previous evidence",
+        "Section without file bytes produces explicit warning",
+        "Fixture name restored to original"
+      ],
+      "sourceChecked": [
+        "Failed worker request clears prior support",
+        "Comparison output contains both source fingerprints",
+        "Result invalidation follows input dependencies",
+        "Asynchronous jobs freeze body controls"
+      ],
+      "unresolved": [
+        "User-approved conceptual seed provenance absent",
+        "QUALITY BAR provenance absent",
+        "Minimum-size rendering unverified",
+        "Comparison result rendering not captured",
+        "Real Growtopia name mutation unverified"
+      ],
+      "scope": "Visual source documentation; fixture behavior does not establish the real client memory layout. PRODUCT.md confirmed facts preserved."
+    }
+  },
+  "components": [],
+  "narrative": {
+    "northStar": null,
+    "overview": "Operate mode: a developer uses the app beside a game client and analysis tools at a desk. The light, cool-tinted work surface remains readable alongside Windows file dialogs and long evidence values. Standard tabs divide runtime testing from file analysis.\n\nThis is a source-derived record of the implemented native Windows interface. A user-approved conceptual seed and QUALITY BAR provenance are absent; this document does not invent or retrospectively claim either.",
+    "keyCharacteristics": [
+      "Light neutral surfaces with restrained teal controls.",
+      "Native Windows typography with monospaced identity values.",
+      "Grouped, scrollable controls and a persistent status footer.",
+      "Evidence stays attached to the exact inputs that produced it."
+    ],
+    "rules": [
+      {
+        "name": "The Evidence Binding Rule",
+        "body": "Display identity and results only for the inputs that produced them; editing current path clears identity, scan, and comparison evidence, editing pattern or section clears scan and comparison evidence, and editing previous path clears comparison evidence.",
+        "section": "components"
+      },
+      {
+        "name": "The Explicit Target Rule",
+        "body": "Runtime actions use an explicitly selected PID; name writes require a successful, supported worker response for that same PID and a valid 1-32 character printable ASCII alias.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do keep status wording beside its semantic color.",
+      "Do preserve explicit PID selection and evidence provenance when extending controls.",
+      "Do use the existing native type, spacing, and control state vocabulary."
+    ],
+    "donts": [
+      "Don't present a unique byte-pattern candidate as a verified name binding.",
+      "Don't leave results visible after their inputs change.",
+      "Don't claim fixture evidence proves the real client's memory layout."
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "target": "Growtopia.exe",
+  "source_sha256": "475b663372aff54b95cae12f0dad26fbea1636160bbf8113c03d4b2912467cd9",
+  "representation": "derived-runtime-code-analysis-image",
+  "snapshot_sha256": "32d0f1bb74a3ac2abe0c04963c819b7f1ee9db131f77053e8e3691cab298858d",
+  "verified_for_name_writes": false,
+  "evidence_id": "ev_3756a1197af6d0b12e43fe0bfc2a1b834971ee94008890259a9488d56b4d7031",
+  "observed_name_field_offset": "0x28",
+  "pointer_chain": null,
+  "features": [
+    {
+      "id": "name_handler_entry",
+      "status": "static-candidate",
+      "pattern": "48 89 5C 24 ?? 48 89 74 24 ?? 55 57 41 56 48 8B EC 48 83 EC ?? 48 8B F2 48 8B D9 45 33 F6 44 89 75 ?? 48 83 C2 20 48 8D 79 28 48 3B FA 74 ?? 4C 8B 42 10 48 83 7A 18 0F 76 ?? 48 8B 12 48 8B CF E8 ?? ?? ?? ??",
+      "section": ".text",
+      "baseline_address": "0x140ae6700",
+      "baseline_match_count": 1,
+      "call_instruction_offset": 64,
+      "call_target": "0x14063d690",
+      "runtime_validation_required": true,
+      "rel32": {
+        "instruction_offset": 64,
+        "displacement_offset": 1,
+        "instruction_length": 5
+      }
+    },
+    {
+      "id": "string_assignment_callsite",
+      "status": "static-candidate",
+      "pattern": "48 83 C2 20 48 8D 79 28 48 3B FA 74 ?? 4C 8B 42 10 48 83 7A 18 0F 76 ?? 48 8B 12 48 8B CF E8 ?? ?? ?? ??",
+      "section": ".text",
+      "baseline_address": "0x140ae6722",
+      "baseline_match_count": 1,
+      "call_instruction_offset": 30,
+      "call_target": "0x14063d690",
+      "runtime_validation_required": true,
+      "rel32": {
+        "instruction_offset": 30,
+        "displacement_offset": 1,
+        "instruction_length": 5
+      }
+    }
+  ]
+}

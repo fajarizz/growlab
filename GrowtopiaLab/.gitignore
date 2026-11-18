@@ -1,0 +1,8 @@
+/build/
+/.tools/
+/.local-client/
+/evidence/*.exe
+/third_party/imgui/.git/
+/evidence/*.snapshot.json
+/evidence/*.log
+/imgui.ini
